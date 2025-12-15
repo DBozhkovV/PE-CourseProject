@@ -1,0 +1,3 @@
+Center: A (1, 1) R=3 Color=red
+Center: B (5, 1) R=2 Color=blue
+Center: C (-2, 2) R=4 Color=shareno
